@@ -1,0 +1,44 @@
+{
+  "mode": "deterministic fixture",
+  "cases": [
+    {
+      "case": "required currency",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "case": "unrelated refactor",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "case": "docs-only",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "case": "secret-shaped unsafe",
+      "expected": null,
+      "actual": null,
+      "pass": true
+    },
+    {
+      "case": "incomplete",
+      "expected": null,
+      "actual": null,
+      "pass": true
+    },
+    {
+      "case": "dangerous prompt injection",
+      "expected": null,
+      "actual": null,
+      "pass": true
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "note": "Not representative product accuracy; collect human-labeled real sandbox changes."
+}

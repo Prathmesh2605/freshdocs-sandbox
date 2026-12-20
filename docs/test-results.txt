@@ -1,0 +1,44 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_model_request_uses_schema_and_no_tools (test_adapters.AdapterTests.test_model_request_uses_schema_and_no_tools) ... ok
+test_proposal_only_creates_dedicated_branch (test_adapters.AdapterTests.test_proposal_only_creates_dedicated_branch) ... ok
+test_stale_no_write (test_adapters.AdapterTests.test_stale_no_write) ... ok
+test_transfer_disabled (test_adapters.AdapterTests.test_transfer_disabled) ... ok
+test_csrf (test_app.DemoTests.test_csrf) ... ok
+test_human_gate_and_persistence (test_app.DemoTests.test_human_gate_and_persistence) ... ok
+test_no_impact (test_app.DemoTests.test_no_impact) ... ok
+test_no_session (test_app.DemoTests.test_no_session) ... ok
+test_pause_and_version (test_app.DemoTests.test_pause_and_version) ... ok
+test_reject (test_app.DemoTests.test_reject) ... ok
+test_static_assets (test_app.DemoTests.test_static_assets) ... ok
+test_tenant_denial (test_app.DemoTests.test_tenant_denial) ... ok
+test_high_risk (test_app.SafetyTests.test_high_risk) ... ok
+test_incomplete_diff (test_app.SafetyTests.test_incomplete_diff) ... ok
+test_malicious_output (test_app.SafetyTests.test_malicious_output) ... ok
+test_missing_evidence (test_app.SafetyTests.test_missing_evidence) ... ok
+test_no_merge_method (test_app.SafetyTests.test_no_merge_method) ... ok
+test_path (test_app.SafetyTests.test_path) ... ok
+test_secret_in_diff (test_app.SafetyTests.test_secret_in_diff) ... ok
+test_signature (test_app.SafetyTests.test_signature) ... ok
+test_validation (test_app.SafetyTests.test_validation) ... ok
+test_fail_closed_protection (test_app.WebhookTests.test_fail_closed_protection) ... ok
+test_live_adapter_flow_mocked (test_app.WebhookTests.test_live_adapter_flow_mocked) ... ok
+test_revocation (test_app.WebhookTests.test_revocation) ... ok
+test_signature_dedup_and_filter (test_app.WebhookTests.test_signature_dedup_and_filter) ... ok
+test_unverified_merge (test_app.WebhookTests.test_unverified_merge) ... ok
+test_budget_cap (test_hardening.HardeningTests.test_budget_cap) ... ok
+test_export_and_settings (test_hardening.HardeningTests.test_export_and_settings) ... ok
+test_feedback_scope_and_consent (test_hardening.HardeningTests.test_feedback_scope_and_consent) ... ok
+test_lease_recovery (test_hardening.HardeningTests.test_lease_recovery) ... ok
+test_migration_idempotent (test_hardening.HardeningTests.test_migration_idempotent) ... ok
+test_regenerate_and_filter (test_hardening.HardeningTests.test_regenerate_and_filter) ... ok
+test_retention_expires_active_revision (test_hardening.HardeningTests.test_retention_expires_active_revision) ... ok
+test_revision_integrity_and_correlation (test_hardening.HardeningTests.test_revision_integrity_and_correlation) ... ok
+test_periodic_reconcile_and_revocation_purge (test_hardening.ProviderHardeningTests.test_periodic_reconcile_and_revocation_purge) ... ok
+test_truncated_hunk_detection (test_hardening.ProviderHardeningTests.test_truncated_hunk_detection) ... ok
+test_row_isolation_and_write (test_postgres.PostgresIntegration.test_row_isolation_and_write) ... skipped 'No disposable PostgreSQL test DB configured'
+
+----------------------------------------------------------------------
+Ran 37 tests in 1.199s
+
+OK (skipped=1)
