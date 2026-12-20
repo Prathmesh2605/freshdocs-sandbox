@@ -1,5 +1,5 @@
 # Payments API
 
-Required fields: amount, currency
+Required fields: amount, currency, reference
 
 The amount is a number.
